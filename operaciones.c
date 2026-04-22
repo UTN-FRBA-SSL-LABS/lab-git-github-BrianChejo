@@ -13,10 +13,6 @@ int restar(int a, int b) {
 }
 
 /* ── multiplicar — implementar en feature/mi-funcion ─────────────────────── */
- 
-int multiplicar(int a, int b) {
-    return a * b; 
-}
 // Implementar la función multiplicar que reciba dos enteros y retorne su producto.
 int multiplicar(int a, int b) {
     return a * b;
@@ -25,7 +21,7 @@ int multiplicar(int a, int b) {
 /* ── esPar ────────────────────────────────────────────────────────────────── */
 
 int esPar(int n) {
-    return (n % 2) == 0;
+    return (n % 2) == 0; /* version main */
 }
 
 int dividir(int a, int b) {
